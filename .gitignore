@@ -1,0 +1,62 @@
+# =========================
+# UNIVERSITY DATA PROTECTION
+# =========================
+
+data/raw/
+data/extracted_frames/
+data/synchronized_pairs/
+data/annotations/
+data/final_dataset/
+
+# =========================
+# MODELS
+# =========================
+
+models/
+*.pt
+*.pth
+*.onnx
+
+# =========================
+# VIDEOS
+# =========================
+
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# =========================
+# IMAGES
+# =========================
+
+*.jpg
+*.jpeg
+*.png
+
+# =========================
+# PYTHON
+# =========================
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# =========================
+# ENVIRONMENTS
+# =========================
+
+venv/
+.env/
+
+# =========================
+# MACOS
+# =========================
+
+.DS_Store
+
+# =========================
+# JUPYTER
+# =========================
+
+.ipynb_checkpoints/
